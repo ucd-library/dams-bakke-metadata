@@ -31,7 +31,6 @@
   "schema:image": {
     "@id": "@base:/kent-bakke-interview.jpg"
   },
-  "schema:creator": "Kent Bakke",
   "schema:contributor": "Audrey Russek",
   "schema:contentLocation": "San Diego, California",
   "schema:datePublished": {
