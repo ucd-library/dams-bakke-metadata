@@ -9,16 +9,5 @@
     "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore#"
   },
   "@id": "",
-  "@type": [
-    "schema:VideoObject",
-    "schema:MediaObject",
-    "schema:CreativeWork"
-  ],
-  "schema:name": "Interview with Kent Bakke, Part 3",
-  "ebucore:filename": "kent-bakke-interview-part-03.mp4",
-  "ebucore:hasMimeType": "video/mp4",
-  "schema:position": "3",
-  "schema:caption": {
-    "@id": "@base:../../captions/kent-bakke-interview-part-03.vtt"
-  }
+  "schema:name": "Captions"
 }
